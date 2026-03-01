@@ -1,0 +1,10 @@
+This program is a student record system written in Python.
+It stores data using list of dictionaries.
+Functions are used for modular programming.
+The menu runs continuously using a while loop.
+For loops are used for searching and displaying records.
+It calculates total, average and grade automatically.
+The program prevents duplicate roll numbers.
+It also displays class statistics.
+This project demonstrates Python fundamentals.
+AI was used only for guidance.
